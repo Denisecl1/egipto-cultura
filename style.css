@@ -1,0 +1,95 @@
+
+html{
+    font:200;
+}
+
+.texto-estilizado {
+    font-family: "Homer Simpson UI";
+    font-size: 19px;
+    font-weight: bold;
+    color: #ffffff;
+   
+}
+/* no se repita una imagen en la pagina
+body{
+    
+
+background-image: url("gato.jpg"); /* Especifica la ruta de tu imagen de fondo */
+/* background-size: cover; /* La imagen se ajustará para cubrir todo el fondo */
+/* background-repeat: no-repeat; /* Evita que la imagen se repita */
+/*background-attachment: fixed; /* Fija la imagen para que no se mueva con el desplazamiento de la página */
+
+/* letra para contenido.*/
+.texto-Contenido{
+    font-family: "Constantia", serif;
+
+    font-size: 19px;
+    font-weight: bold;
+    color: #d485ca;
+}
+#Citado_id{
+    color: #be8eeb;
+}
+.titulo_bienvenida{
+    color:aquamarine;
+}
+.titulo_bienvenida:hover{
+    color:#be8eeb;
+}
+.titulo_bienve::first-letter{
+    color:rgb(245, 245, 245);
+}
+img{
+    border:solid 10px var(--secundary-color);
+    box-shadow: 0px 6px 10px #D4F1F9 ;
+}
+video {
+    border: 10px dashed var(--secundary-color); /* Utilizando la variable de color */
+    box-shadow: 0px 6px 10px 1px rgb(255, 254, 252); /* Sintaxis corregida para box-shadow */
+    margin: 5px;
+}
+.figcaption-sombreado{
+    text-shadow: 4px 4px 6px var(--sombreado);
+    
+}
+:root{
+    --color-caja:  rgb(134, 136, 50);
+    --main-font: 'Roboto', sans-serif;
+    --main-font: 'Lucida Sans', sans-serif;
+    --text-parrafo: 'Open Sans', sans-serif;
+    --color-secundario: #D4F9F1;
+    --sombreado: #c0a3eeec; 
+
+
+}
+.titulo-seccion{
+    background-color: var(--color-caja);
+    font-size: 29px;
+    border:solid 5px rgb(245, 230, 230);
+    margin: 5px;
+}
+.par1{
+    background-color: rgb(174, 196, 76,50%);
+    font-size: 19px;
+
+
+}
+.cajas{
+    background-color: rgb(205, 175, 233,50%);
+    border:solid 4px rgb(248, 235, 235);
+    margin: 5px;
+  
+   
+}
+@media(max-width:991px){
+    .slider-box{
+      width: 100%;
+  
+    }
+}  
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+    
